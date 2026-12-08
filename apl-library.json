@@ -1,0 +1,20 @@
+{
+  "name": "codecarbon",
+  "package": "codecarbon",
+  "version": "1.0.0",
+  "title": "مكتبة codecarbon — مكتبة codecarbon للغة APL للغة APL",
+  "description": "مكتبة codecarbon للغة APL. كلمات عربية للغة APL تلف حزمة codecarbon.",
+  "entry": "codecarbon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codecarbon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codecarbon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codecarbon"
+}
