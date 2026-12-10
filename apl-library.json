@@ -3,7 +3,7 @@
  "package": "codecarbon",
  "version": "1.0.0",
  "title": "مكتبة codecarbon للغة APL",
- "description": "مكتبة codecarbon للغة APL. كلمات عربية للغة APL تلف حزمة codecarbon.",
+ "description": "قياس انبعاثات الكربون من تشغيل الكود بأسماء عربية: إخراج النتائج لكل مهمة.",
  "entry": "codecarbon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
